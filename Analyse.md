@@ -37,4 +37,4 @@ For the admin:
 
 ## Use Case
 
-[[https://github.com/sleepingsociety/LibraryOfKnowledge/blob/master/gitImg/uml.png |Use Case Diagram]]
+[[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/uml.png |Use Case Diagram]]
