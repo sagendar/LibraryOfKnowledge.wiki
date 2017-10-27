@@ -4,7 +4,7 @@
 The idea behind the Library of Knowledge is to create a platform to exchange knowledge and gain new knowledge. We wanted to create something that is a bit bigger of a project that also challenges us so we learn new things and can implement the things we learned during the module. The platform should be similar to stackoverflow but you can also create documentation's and if we have spare time, we want to implement some more features.
 
 ## System requirements
-The page is hosted locally with the Apache web server from xampp and has a mysql database. The main programming language will be php. 
+The page is hosted on a nginx web server with and has a mysql database. The main programming language will be php. 
 
 ## System functions
 MH = Must have function | SH = Should have function | CH = Could have function
