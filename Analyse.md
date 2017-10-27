@@ -37,5 +37,4 @@ For the admin:
 
 ## Use Case
 
-![Use Case Diagramm](D:\TBZ\img\uml.png)
-
+[[https://github.com/sleepingsociety/LibraryOfKnowledge/blob/master/gitImg/uml.png |Use Case Diagram]]
