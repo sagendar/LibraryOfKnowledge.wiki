@@ -39,3 +39,12 @@ For the admin:
 
 [[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCaseDiagram.png |Use Case Diagram]]
 
+[[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCase1.png |Use Case Table 1]]
+[[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCase2.png |Use Case Table 2]]
+[[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCase3.png |Use Case Table 3]]
+[[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCase4.png |Use Case Table 4]]
+[[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCase5.png |Use Case Table 5]]
+[[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCase6.png |Use Case Table 6]]
+[[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCase7.png |Use Case Table 7]]
+[[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCase8.png |Use Case Table 8]]
+[[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCase9.png |Use Case Table 9]]
