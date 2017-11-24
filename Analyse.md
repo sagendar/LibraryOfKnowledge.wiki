@@ -28,12 +28,12 @@ For the admin:
 * Have a log file
 
 ## Sense & purpose
+Library of Knowledge should be a platform where people from all over the world can post Documentations & Questions and get help from other people. It should be something similar to stackOverflow, but not really stackOverflow. It should help users grow their knowledge and be a place where you can look up topics and don't have to google for hours to find something. 
 
 ## Work method
+We used scrum an agile software development method. Every Friday morning we did a quick review of the work we did in this "1-week sprint" and then planned what we wanted to in the next sprint. If we didn't have school, we did our review over a call. Like this we good always have good knowledge what the other person was doing and what was going on next.
 
 ## Estimations 
-
-## ERD / ERM
 
 ## Use Case
 
