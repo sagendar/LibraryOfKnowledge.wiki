@@ -33,8 +33,6 @@ Library of Knowledge should be a platform where people from all over the world c
 ## Work method
 We used scrum an agile software development method. Every Friday morning we did a quick review of the work we did in this "1-week sprint" and then planned what we wanted to in the next sprint. If we didn't have school, we did our review over a call. Like this we good always have good knowledge what the other person was doing and what was going on next.
 
-## Estimations 
-
 ## Use Case
 
 [[https://github.com/sagendar/LibraryOfKnowledge/blob/master/gitImg/UseCaseDiagram.png |Use Case Diagram]]
